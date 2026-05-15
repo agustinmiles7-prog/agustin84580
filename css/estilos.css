@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+/* Custom Properties */
+html {
+    /* Colores de Fondo */
+    --bg-clr-200: hsl(214, 25%, 11%);
+    --bg-clr-400: hsl(212, 19%, 16%);
+    --bg-clr-400-75: hsl(212, 19%, 16%, 0.75);
+    --bg-clr-500: hsl(212, 19%, 25%);
+    /* Color de texto */
+    --text-color:hsl(212, 25%, 85%);
+    /* Color de acento */
+    --accent-color-200: hsl(22, 44%, 12%);
+    --accent-color-400: hsl(22, 100%, 65%);
+    --accent-color-500: hsl(22, 100%, 85%);
+}
+/* Reset de la hoja de estilos */
+* {
+    box-sizing: border-box;
+    margin: 0;
+  
+   font-family: inter, sans-serif;font-optical-sizing: auto;
+}
+
+/* Estilos Generales */
+body {                                        
+    background-color: var(--bg-clr-200);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 400;
+    /* font-style: italic */
+    text-align: center;
+}
+
+
+/* Estilos para el Header */
+header {
+    background-color: var(--bg-clr-400);
+    padding: 1.5rem;
+    text-align: center;
+}
+
+header h1 { /* Selector compuesto */
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+
+
+/* Estilos para las Secciones */
+section {
+    width: min(62rem, 100%);
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+/* Seccion de Bienvenida */
+/* Selector de ID */
+#Bienvenida {
+    min-height: 32rem;
+    background-image: url('../img/bienvenida.jpg'); 
+    background-size: cover;
+    padding: 0; 
+
+    display: flex;
+    flex-direction: column;
+    justify-content:center; 
+    align-items: stretch;
+    gap: 0; 
+}
+
+#Bienvenida h1 {
+    background-color: var(--bg-clr-400-75);
+    padding: 1.5rem 1rem;
+}
+
+
+/* EStilos para el Footer */
+
+
+
+/* Clase 2 y 3: Modelo de Caja */
+/* div {
+    background-color: var(--bg-clr-500);
+    padding: 16px;
+    border: 2px solid var(--accent-color-400);
+    margin: 16px auto 32px;
+
+    width: min(650px, 75%);
+    min-height: 250px;
+} */
+
+/* Box Sizing */
+  .box-sizing-content {  
+    box-sizing: content-box; /* Suma el valor de su padding y borde al tamaño final del elemento. */
+}
+.box-sizing-border {
+  box-sizing: border-box; /* Los elementos no modifican su tamaño siguiendo el padding y borde. */
+}
+
+/* Clase 4: Imagenes */
+.img-item {
+    width: 12rem;
+    object-fit: cover;
+    aspect-ratio: 2/3;
+    border-radius: 1rem;
+    filter:grayscale(100)
+}
+
+.img-item:hover {
+    filter:grayscale(0);
+    cursor: pointer;
+    border: 0.2rem solid var(--accent-color-400);
+}
+
+.img-responsive {
+    width: 100%;
+}
+
+/* Clase 4 Flexbox */
+.contenedor-flex-row {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5rem;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--bg-color-500);
+    padding: 2rem;
+    min-height: 32rem;
+    margin-bottom: 2rem;
+}
+
+.contenedor-flex-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    justify-content: flex-end;
+    align-items: stretch;
+    background-color: var(--bg-color-500);
+    padding: 2rem;
+    min-height: 32rem;
+    margin-bottom: 2rem;
+   
+}
+
+.item {
+    padding: 2rem;
+    border: 0.2rem solid var(--accent-color-400);
+    text-align: center;
+    
+    border-radius: 1rem;
+    background-color: var(--bg-color-200);
+}
+
+/* Clase 5: Links y ejercicio de Novedades */
+/* Estilo para vínculos */
+a {
+text-decoration: none;
+}
+
+/* Links para el header */
+a.link-h1:link,
+a.link-h1:visited {
+color: var(--accent-color-400);
+}
+
+a.link-h1:hover,
+a.link-h1:active {
+color: var(--accent-color-500);
+}
+
+a.link-nav:link,
+a.link-nav:visited {
+color: var(--text-color);
+}
+
+a.link-nav:hover,
+a.link-nav:active {
+color: var(--accent-color-400);
+}
+
+/* Links para el main */
+/* Reposo, :link */
+/* Reposo, :visited */
+main a:link,
+main a:visited {
+color: var(--accent-color-400);
+}
+
+/* Hover, :hover */
+/* Hover, :active */
+main a:hover,
+main a:active {
+color: var(--accent-color-500);
+}
